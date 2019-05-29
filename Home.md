@@ -3,6 +3,7 @@ Welcome to the Object-Action-Detection-Tracking wiki!
 
 # 참여기관(책임자) 
 서울대학교 최진영
+한국로봇융합연구원 최영호
 
 # 목표
 ### 객체 검출 정밀도
