@@ -14,6 +14,7 @@ Welcome to the Object-Action-Detection-Tracking wiki!
 
 # 과제
 * 멀티모달 전/배경 분리
-* 멀티모달 객체검출 및 추적
+* 멀티모달 객체 검출
+* 멀티모달 객체 추적
 * 멀티모달 사람행동 분류
 
