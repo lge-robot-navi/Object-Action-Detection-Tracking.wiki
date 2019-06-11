@@ -1,9 +1,15 @@
 Welcome to the Object-Action-Detection-Tracking wiki!
 
 
-# 참여기관(책임자) 
-* 서울대학교 최진영 교수 (jychoi@snu.ac.kr)
+# 참여기관 
 * ![](http://en.snu.ac.kr/_skin/default/images/common/logo.gif)
+* 서울대학교 최진영 교수 (jychoi@snu.ac.kr)
+* (nojunk@snu.ac.kr)
+* (jy.jeong@snu.ac.kr)
+* (kimjiss0305@snu.ac.kr)
+* (suno8386@snu.ac.kr)
+* (yoojy31@snu.ac.kr)
+* (kyuewang5056@gmail.com)
 
 # 목표
 ### 객체 검출 정밀도
