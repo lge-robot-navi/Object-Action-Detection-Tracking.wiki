@@ -1,15 +1,14 @@
 Welcome to the Object-Action-Detection-Tracking wiki!
 
-
 # 참여기관 
-* ![](http://en.snu.ac.kr/_skin/default/images/common/logo.gif)
-* 최진영 교수 (jychoi@snu.ac.kr)
+* __최진영__ 교수 (Jin Young Choi) [E-mail](mailto:jychoi@snu.ac.kr)
 * 곽노준 교수 (nojunk@snu.ac.kr)
-* 정지엽 (jy.jeong@snu.ac.kr)
-* 김지수 (kimjiss0305@snu.ac.kr)
-* 김선오 (suno8386@snu.ac.kr)
-* 유재영 (yoojy31@snu.ac.kr)
-* 이규왕 (kyuewang5056@gmail.com)
+* 이규왕 석박통합과정(kyuewang5056@gmail.com)
+* 엄대호 석박통합과정(umdaeho1@gmail.com)
+* 이호준 석박통합과정(hojun815@snu.ac.kr)
+* 유재영 석박통합과정(yoojy31@snu.ac.kr)
+
+# 
 
 # 목표
 ### 객체 검출 정밀도
@@ -23,4 +22,21 @@ Welcome to the Object-Action-Detection-Tracking wiki!
 * 멀티모달 객체 검출
 * 멀티모달 객체 추적
 * 멀티모달 사람행동 분류
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
