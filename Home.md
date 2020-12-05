@@ -1,12 +1,12 @@
 Welcome to the Object-Action-Detection-Tracking wiki!
 
 # 참여기관 
-* __최진영__ 교수 (Jin Young Choi) [E-mail](mailto:jychoi@snu.ac.kr)
-* 곽노준 교수 (nojunk@snu.ac.kr)
-* 이규왕 석박통합과정(kyuewang5056@gmail.com)
-* 엄대호 석박통합과정(umdaeho1@gmail.com)
-* 이호준 석박통합과정(hojun815@snu.ac.kr)
-* 유재영 석박통합과정(yoojy31@snu.ac.kr)
+* [✉️](mailto:jychoi@snu.ac.kr) __최진영__ 교수 (Jin Young Choi) 
+* [✉️](mailto:nojunk@snu.ac.kr) __곽노준__ 교수 (Nojun Kwak) 
+* [✉️](mailto:kyuewang5056@gmail.com) __이규왕__ 석박통합과정 (Kyuewang Lee) 
+* [✉️](mailto:umdaeho1@gmail.com) __엄대호__ 석박통합과정 (Daeho Um) 
+* [✉️](mailto:hojun815@snu.ac.kr) __이호준__ 석박통합과정 (Hojun Lee) 
+* [✉️](mailto:yoojy31@snu.ac.kr) __유재영__ 석박통합과정 (Jaeyoung Yoo) 
 
 # 
 
