@@ -12,7 +12,7 @@ Welcome to the Object-Action-Detection-Tracking wiki!
 
 
 # 연구개발 기술
-### 정량적 평가 목표 기술
+## 정량적 평가 목표 기술
 |__연구기술__|__평가 데이터셋__|__기술내용__|
 |:---:|:---:|:---------:|
 |__전경분리__|[CDNet](http://www.changedetection.net/ "CDNet 데이터셋 홈페이지")|입력 영상을 전경과 배경으로 분류하는 기술|
@@ -20,44 +20,47 @@ Welcome to the Object-Action-Detection-Tracking wiki!
 |__객체추적__|[OTB-100](http://cvlab.hanyang.ac.kr/tracker_benchmark/datasets.html "OTB-100 데이터셋 홈페이지")|입력 영상에서 단일한 객체의 위치와 경계 박스를 추적하는 기술|
 |__행동분류__|[UCF-11](https://www.crcv.ucf.edu/data/UCF_YouTube_Action.php "UCF-11 데이터셋 홈페이지")|입력 영상에서 사람의 행동을 분류하는 기술|
 
-### 실외 무인경비로봇 객체인식 통합모듈 (_a.k.a._ '서울대모듈')
+### 정량적 평가 목표 기술 설명
+- __4차년도(2020년)__
+  - 전경분리
+    - 설명1
+  - 객체검출
+    - 설명2
+  - 객체추적
+    - 설명3
+  - 행동분류
+    - 설명4
 
+- __5차년도(2021년)__
+  - 전경분리
+    - 설명1
+  - 객체검출
+    - 설명2
+  - 객체추적
+    - 설명3
+  - 행동분류
+    - 설명4
 
+## 실외 무인경비로봇 객체인식 통합모듈 (_a.k.a._ '서울대모듈')
+|기술 모듈|담당자|개발 모듈 버전|기타 사항|
+|:------:|:----:|:-----------:|:-------:|
+|전경분리\+객체검출|이호준\(4차년도\)|4\.5 \([모듈링크](https://github.com/lge-robot-navi/Object-Action-Detection-Tracking/blob/master/3_Code/SNU_v3/src/snu_module/scripts4/module_lib/v4_5/DET.py "통합모듈(검출) Source 페이지")\)|-|
+|객체추적|이규왕\(4차년도\)|4\.5 \([모듈링크](https://github.com/lge-robot-navi/Object-Action-Detection-Tracking/blob/master/3_Code/SNU_v3/src/snu_module/scripts4/module_lib/v4_5/TRK.py "통합모듈(추적) Source 페이지")\)|-|
+|행동분류|엄대호\(4차년도\)|4\.5 \([모듈링크](https://github.com/lge-robot-navi/Object-Action-Detection-Tracking/blob/master/3_Code/SNU_v3/src/snu_module/scripts4/module_lib/v4_5/ACL.py "통합모듈(행동분류) Source 페이지")\)|-|
 
-
-* 멀티모달 전경분리
-  * 1
-* 멀티모달 객체검출
-* 멀티모달 객체추적
-* 멀티모달 행동분류
-
-# 목표
-### 객체 검출 정밀도
-* 정지 및 이동 시점, 주/야간 환경 변화, 흔들림에 강인함
-* F-score 90%(주간), 65%(야간)
-### 객체 추적 정밀도
-* 외형변화,가려짐, 흔들림, 배경간섭등에 강인한 성능 (95% 이상, OTB-100 기준)
-
-# 과제
-* 멀티모달 전/배경 분리
-* 멀티모달 객체 검출
-* 멀티모달 객체 추적
-* 멀티모달 사람행동 분류
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### 통합모듈 세부 기술 설명
+- 전경분리
+  - __*Dev-4.5*__
+    - 설명1
+- 객체검출
+  - __*Dev-4.5*__
+    - 설명2
+- 객체추적
+  - __*Dev-4.5*__
+    - 설명3
+- 행동분류
+  - __*Dev-4.5*__
+    - 설명4
 
 
 
