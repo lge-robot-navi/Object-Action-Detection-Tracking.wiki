@@ -23,9 +23,13 @@ Welcome to the Object-Action-Detection-Tracking wiki!
 ### 정량적 평가 목표 기술 설명
 - __4차년도(2020년)__
   - 전경분리
-    - 설명1
+    - DeepLab v3+에서 사용되는 ResNet Backbone 네트워크를 사용
+    - Backbone 후반부 layer에 Atrous Convolutional Layer를 사용함으로써 성능 향상
+    - 일부 CNN을 Depth-wise Separable Convolution으로 변경함으로써 속도 향상
   - 객체검출
-    - 설명2
+    - 데이터 전처리 방법의 다각화를 통한 성능 향상
+    - 최신 목적함수 통합 적용을 통한 성능 향상
+    - 멀티모달 attention 네트워크를 이용 (RGB, Infrared, 전경분리 결과)
   - 객체추적
     - 설명3
   - 행동분류
