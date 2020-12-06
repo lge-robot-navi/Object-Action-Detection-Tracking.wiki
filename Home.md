@@ -44,7 +44,7 @@ Welcome to the Object-Action-Detection-Tracking wiki!
 ## 실외 무인경비로봇 객체인식 통합모듈 (_a.k.a._ '서울대모듈')
 |기술 모듈|담당자|개발 모듈 버전|기타 사항|
 |:------:|:----:|:-----------:|:-------:|
-|전경분리\+객체검출|이호준\(4차년도\)|4\.5 \([모듈링크](https://github.com/lge-robot-navi/Object-Action-Detection-Tracking/blob/master/3_Code/SNU_v3/src/snu_module/scripts4/module_lib/v4_5/DET.py "통합모듈(검출) Source 페이지")\)|-|
+|전경분리\+객체검출|이호준\(4차년도\)|4\.5 \([모듈링크](https://github.com/lge-robot-navi/Object-Action-Detection-Tracking/blob/master/3_Code/SNU_v3/src/snu_module/scripts4/module_lib/v4_5/DET.py "통합모듈(검출) Source 페이지")\)|전경분리 모듈은 객체검출 모듈 내부에 구현되어 있음.|
 |객체추적|이규왕\(4차년도\)|4\.5 \([모듈링크](https://github.com/lge-robot-navi/Object-Action-Detection-Tracking/blob/master/3_Code/SNU_v3/src/snu_module/scripts4/module_lib/v4_5/TRK.py "통합모듈(추적) Source 페이지")\)|-|
 |행동분류|엄대호\(4차년도\)|4\.5 \([모듈링크](https://github.com/lge-robot-navi/Object-Action-Detection-Tracking/blob/master/3_Code/SNU_v3/src/snu_module/scripts4/module_lib/v4_5/ACL.py "통합모듈(행동분류) Source 페이지")\)|-|
 
