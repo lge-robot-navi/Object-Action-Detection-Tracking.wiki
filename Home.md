@@ -33,13 +33,13 @@ Welcome to the Object-Action-Detection-Tracking wiki!
 
 - __5차년도(2021년)__
   - 전경분리
-    - 설명1
+    - TBA
   - 객체검출
-    - 설명2
+    - TBA
   - 객체추적
-    - 설명3
+    - TBA
   - 행동분류
-    - 설명4
+    - TBA
 
 ## 실외 무인경비로봇 객체인식 통합모듈 (_a.k.a._ '서울대모듈')
 |기술 모듈|담당자|개발 모듈 버전|기타 사항|
